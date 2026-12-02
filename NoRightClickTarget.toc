@@ -2,6 +2,6 @@
 ## Title: No Right Click Target
 ## Notes: Prevents right-click targeting from world-frame camera movement.
 ## Author: Yvairel
-## Version: 12.1.5-3
+## Version: 12.1.7-4
 
 NoRightClickTarget.lua
