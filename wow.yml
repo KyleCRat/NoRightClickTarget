@@ -1,0 +1,11 @@
+base: lua51
+globals:
+    MouselookStop:
+        args: []
+    WorldFrame.HookScript:
+        method: true
+        args:
+            - type: string
+            - type: function
+            - type: number
+              required: false
